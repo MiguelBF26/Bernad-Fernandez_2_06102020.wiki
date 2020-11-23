@@ -6,4 +6,4 @@ Merci de votre attention
 
 Cordialement
 
-M. Bernad-Fernandez Migue
+M. Bernad-Fernandez Miguel
